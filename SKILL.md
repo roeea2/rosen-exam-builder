@@ -86,14 +86,19 @@ workspace. Never download a book, and never copy one into the skill or into any 
 
 Read `references/exam-design.md` before writing questions. In short:
 
-* One question per chapter or topic, 4-5 sections each, from concept to calculation, mixing drawing, calculation,
-  explanation and figure reading.
+* One question per chapter or topic, from concept to calculation, mixing drawing, calculation, explanation and
+  figure reading.
+* At most 18 items in the whole exam, and every sub-item counts: א(1) and א(2) are two items, a section with no
+  sub-items is one. With 3 questions that is at most 6 items per question (with n questions, at most 18/n each).
+* The sections of a question follow one another in order, on the same story: a section may build on the result of
+  the one before it, but it does not have to.
 * Choose the data backwards from clean, realistic answers; keep grid points on nodes; avoid edge cases and visual
   coincidences.
 * For a review exam: same chapters, skills and difficulty, but different contexts and different numbers.
 
 Write down, for yourself, a short plan table: question, chapter, skill per section, context, key answers (and the
-review exam's context for each question). Check it against the difficulty level and the time.
+review exam's context for each question). Check it against the difficulty level and the time, and count the items
+(sub-items included): more than 18 in the exam, or more than 18/n in one question, means cutting or merging.
 
 ## 4. Build
 

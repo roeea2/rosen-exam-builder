@@ -21,8 +21,12 @@
 ## 2. Structure of an exam
 
 * One question per chapter or topic when possible, in the order of the book.
-* Each question: a short stem with a figure, then sections א, ב, ג... with sub-items (1), (2), (3). Four or five
-  sections per question is typical for a 2-hour exam with 3 questions.
+* Each question: a short stem with a figure, then sections א, ב, ג... with sub-items (1), (2), (3).
+* Length limit: at most 18 items in the whole exam, counting every sub-item (א(1) and א(2) are two items; a section
+  with no sub-items is one). With 3 questions that is at most 6 items per question; with n questions, at most 18/n
+  each. Count the items in the plan table before writing; cut or merge sections until the count fits.
+* The sections follow one another in order, on the same story and the same data: a section may use the result of
+  the one before it, but it does not have to. When it does, say which value to use (section 4).
 * Inside a question go from the concept to the calculation: an "explain why" section, a drawing section, one or two
   calculations, then a short application or a "what happens if" section.
 * Mix skills across the exam: reading a figure or a grid, drawing rays or vectors, a calculation, a qualitative
@@ -82,5 +86,7 @@ Match the time: about 30-40 minutes of work per question at the chosen level for
 * Wording that let students read a question two ways ("איזו יד מרימה הדמות, כפי שנועה רואה אותה?") was rewritten
   to one meaning ("אילו הדמות הייתה אדם אמיתי שעומד מול נועה, איזו יד שלו הייתה מורמת?").
 * If a sketch has no figure in the questionnaire, say "סרטטו במחברת"; if it does, the instructions say to draw on it.
+* "לא יותר מ-18 סעיפים בסך הכול": every sub-item counts, so 3 questions get at most 6 items each, and the sections
+  follow one another in order (a section may depend on the one before it, but does not have to).
 * If the teacher asks for a figure detail (e.g. "שיהיה נח לראות את המשבצות למטה בריצפה"), make that detail clearly
   visible and keep it in later versions.
